@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Your forked gta4xlveu device tree -->
+  <project name="dr3dn0ut/android_device_samsung_gta4xlveu"
+           path="device/samsung/gta4xlveu"
+           remote="github"
+           revision="main" />
+
+  <!-- Matching kernel & vendor repos from gta4xlve-dev -->
+  <project name="gta4xlve-dev/android_kernel_samsung_gta4xlveu"
+           path="kernel/samsung/gta4xlveu"
+           remote="github"
+           revision="main" />
+
+  <project name="gta4xlve-dev/proprietary_vendor_samsung_gta4xlveu"
+           path="vendor/samsung/gta4xlveu"
+           remote="github"
+           revision="main" />
+</manifest>
