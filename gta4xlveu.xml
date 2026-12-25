@@ -7,12 +7,12 @@
            revision="main" />
 
   <!-- Matching kernel & vendor repos from gta4xlve-dev -->
-  <project name="gta4xlve-dev/android_kernel_samsung_gta4xlveu"
-           path="kernel/samsung/gta4xlveu"
+  <project name="gta4xlve-dev/android_kernel_samsung_gta4xlve"
+           path="kernel/samsung/gta4xlve"
            remote="github"
            revision="main" />
 
-  <project name="gta4xlve-dev/proprietary_vendor_samsung_gta4xlveu"
+  <project name="gta4xlve-dev/android_vendor_samsung_gta4xlveu"
            path="vendor/samsung/gta4xlveu"
            remote="github"
            revision="main" />
