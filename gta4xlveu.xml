@@ -3,7 +3,7 @@
   <project name="dr3dn0ut/android_device_samsung_gta4xlveu"
            path="device/samsung/gta4xlveu"
            remote="github"
-           revision="lineage-23.2" />
+           revision="lineage-24.0" />
 
   <project name="gta4xlve-dev/android_kernel_samsung_gta4xlve"
            path="kernel/samsung/gta4xlve"
